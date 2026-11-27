@@ -129,8 +129,8 @@ Fitur pengiriman formulir pada `pages/kontak.php` telah diuji menggunakan **Post
 ## 👤 Penulis
 
 **Diky Raihan Subagja**  
-- GitHub: [@username-kamu](https://github.com/username-kamu)
-- Instagram: [@username-kamu](https://instagram.com/username-kamu)
+- GitHub: [@username-kamu](https://github.com/raihanzdiky)
+- Instagram: [@username-kamu](https://instagram.com/dikyrhnz_)
 
 ---
 *Dibuat sebagai bagian dari pemenuhan tugas Ujian Tengah Semester (UTS) Mata Kuliah Web Programming.*
